@@ -1,0 +1,95 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tailwind Transitions & Animations</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 p-6 text-gray-800">
+  <main class="mx-auto max-w-3xl space-y-8">
+    <h1 class="text-2xl font-bold">Tailwind Transitions & Animations</h1>
+
+    <!-- 1. Hover button -->
+    <section>
+      <button class="rounded bg-blue-600 px-5 py-2 text-white transition duration-300 hover:scale-105 hover:bg-blue-800">
+        Hover Button
+      </button>
+    </section>
+
+    <!-- 2. Text fades in when card is hovered -->
+    <section>
+      <div class="group w-64 rounded-lg bg-white p-5 shadow transition">
+        <h2 class="font-semibold">Hover this card</h2>
+        <p class="mt-2 opacity-0 transition-opacity duration-500 group-hover:opacity-100">
+          This text fades in on hover.
+        </p>
+      </div>
+    </section>
+
+    <!-- 3. Image zooms on hover -->
+    <section>
+      <div class="w-64 overflow-hidden rounded-lg">
+        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=600"
+             alt="Landscape" class="h-40 w-full object-cover transition-transform duration-700 hover:scale-110">
+      </div>
+    </section>
+
+    <!-- 4. Sidebar toggle -->
+    <section class="flex gap-4">
+      <button id="sidebarButton" class="rounded bg-gray-800 px-4 py-2 text-white">
+        Toggle Sidebar
+      </button>
+      <aside id="sidebar" class="w-0 overflow-hidden rounded bg-gray-800 text-white transition-all duration-500">
+        <div class="w-40 p-4">Sidebar content</div>
+      </aside>
+    </section>
+
+    <!-- 5. Pulsing notification badge -->
+    <section>
+      <span class="animate-pulse inline-block rounded-full bg-red-500 px-3 py-1 text-sm text-white">
+        3 Notifications
+      </span>
+    </section>
+
+    <!-- 6. CSS-only spinner -->
+    <section>
+      <div class="h-10 w-10 animate-spin rounded-full border-4 border-gray-300 border-t-blue-600"></div>
+    </section>
+
+    <!-- 7. Bouncing download arrow -->
+    <section>
+      <div class="animate-bounce inline-block text-3xl" aria-label="Download arrow">⬇</div>
+    </section>
+
+    <!-- 8. Typing effect (pulse approximation) -->
+    <section>
+      <p class="animate-pulse font-medium">Tailwind animation practice!</p>
+    </section>
+
+    <!-- 9. Page-load animation (pulse approximation) -->
+    <section class="animate-pulse rounded-lg bg-white p-5 shadow">
+      <h2 class="font-semibold">Page Load Animation</h2>
+      <p>This section has a pulsing animation.</p>
+    </section>
+
+    <!-- 10. Click button animation (ripple approximation) -->
+    <section>
+      <button class="rounded bg-purple-600 px-5 py-2 text-white transition-transform duration-150 active:scale-95">
+        Click Me
+      </button>
+    </section>
+  </main>
+
+  <script>
+    const sidebarButton = document.getElementById("sidebarButton");
+    const sidebar = document.getElementById("sidebar");
+
+    sidebarButton.addEventListener("click", () => {
+      sidebar.classList.toggle("w-0");
+      sidebar.classList.toggle("w-48");
+    });
+  </script>
+</body>
+</html>
