@@ -1,0 +1,203 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tailwind Lab 30</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100 p-6 text-gray-800">
+
+    <main class="mx-auto max-w-4xl space-y-10">
+
+        <h1 class="text-2xl font-bold">Tailwind Lab 30</h1>
+
+        <!-- 1. Simple table with borders and striped rows -->
+        <section>
+            <h2 class="mb-3 text-lg font-semibold">1. Simple Table</h2>
+
+            <table class="w-full border border-gray-400">
+                <thead>
+                    <tr class="bg-gray-300">
+                        <th class="border p-3">ID</th>
+                        <th class="border p-3">Name</th>
+                        <th class="border p-3">Course</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr class="odd:bg-white even:bg-gray-200">
+                        <td class="border p-3">1</td>
+                        <td class="border p-3">Rahul</td>
+                        <td class="border p-3">BCA</td>
+                    </tr>
+
+                    <tr class="odd:bg-white even:bg-gray-200">
+                        <td class="border p-3">2</td>
+                        <td class="border p-3">Amit</td>
+                        <td class="border p-3">B.Tech</td>
+                    </tr>
+
+                    <tr class="odd:bg-white even:bg-gray-200">
+                        <td class="border p-3">3</td>
+                        <td class="border p-3">Priya</td>
+                        <td class="border p-3">MCA</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+
+        <!-- 2. Responsive table with mobile scrolling -->
+        <section>
+            <h2 class="mb-3 text-lg font-semibold">2. Responsive Table</h2>
+
+            <div class="overflow-x-auto">
+                <table class="w-full min-w-[600px] border border-gray-400">
+                    <thead class="bg-blue-200">
+                        <tr>
+                            <th class="border p-3">ID</th>
+                            <th class="border p-3">Name</th>
+                            <th class="border p-3">Email</th>
+                            <th class="border p-3">Course</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr class="bg-white">
+                            <td class="border p-3">1</td>
+                            <td class="border p-3">Rahul</td>
+                            <td class="border p-3">rahul@gmail.com</td>
+                            <td class="border p-3">BCA</td>
+                        </tr>
+
+                        <tr class="bg-gray-200">
+                            <td class="border p-3">2</td>
+                            <td class="border p-3">Amit</td>
+                            <td class="border p-3">amit@gmail.com</td>
+                            <td class="border p-3">B.Tech</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+
+        <!-- 3. SVG icon with Tailwind colors -->
+        <section>
+            <h2 class="mb-3 text-lg font-semibold">3. SVG Icon</h2>
+
+            <svg class="h-12 w-12 text-blue-600"
+                 fill="none" stroke="currentColor"
+                 viewBox="0 0 24 24">
+
+                <path stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M5 13l4 4L19 7">
+                </path>
+            </svg>
+        </section>
+
+
+        <!-- 4. Animated SVG hover color change -->
+        <section>
+            <h2 class="mb-3 text-lg font-semibold">4. Animated SVG Hover Color</h2>
+
+            <svg class="h-12 w-12 text-gray-500 transition-colors duration-500 hover:text-red-600"
+                 fill="none" stroke="currentColor"
+                 viewBox="0 0 24 24">
+
+                <path stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M12 2L15 9H22L16 14L18 22L12 17L6 22L8 14L2 9H9L12 2Z">
+                </path>
+            </svg>
+        </section>
+
+
+        <!-- 5. Transform scale on hover -->
+        <section>
+            <h2 class="mb-3 text-lg font-semibold">5. Scale on Hover</h2>
+
+            <div class="w-40 rounded-lg bg-blue-600 p-6 text-center text-white transition-transform duration-300 hover:scale-110">
+                Hover Me
+            </div>
+        </section>
+
+
+        <!-- 6. Rotate element 45 degrees on hover -->
+        <section>
+            <h2 class="mb-3 text-lg font-semibold">6. Rotate on Hover</h2>
+
+            <div class="w-32 rounded-lg bg-green-600 p-6 text-center text-white transition-transform duration-300 hover:rotate-45">
+                Rotate Me
+            </div>
+        </section>
+
+
+        <!-- 7. Button with press effect -->
+        <section>
+            <h2 class="mb-3 text-lg font-semibold">7. Button Press Effect</h2>
+
+            <button class="rounded-lg bg-purple-600 px-6 py-3 text-white transition-transform duration-150 active:scale-95">
+                Click Me
+            </button>
+        </section>
+
+
+        <!-- 8. Card with 3D hover tilt effect -->
+        <section>
+            <h2 class="mb-3 text-lg font-semibold">8. 3D Hover Tilt</h2>
+
+            <div class="w-64 rounded-xl bg-white p-6 shadow-lg transition-transform duration-300 hover:rotate-3 ">
+                <h3 class="text-xl font-bold">3D Card</h3>
+                <p class="mt-2 text-gray-600">
+                    Hover over this card to see the 3D tilt effect.
+                </p>
+            </div>
+        </section>
+
+
+        <!-- 9. Interactive checkbox toggle state -->
+        <section>
+            <h2 class="mb-3 text-lg font-semibold">9. Checkbox Toggle</h2>
+
+            <label class="flex cursor-pointer items-center gap-3">
+                <input type="checkbox" class="peer h-5 w-5 accent-blue-600">
+
+                <span class="text-gray-700 peer-checked:text-green-600">
+                    Accept Terms and Conditions
+                </span>
+            </label>
+
+            <p class="mt-2 text-sm text-gray-500">
+                Select the checkbox to change the text color.
+            </p>
+        </section>
+
+
+        <!-- 10. Interactive menu show/hide on hover -->
+        <section>
+            <h2 class="mb-3 text-lg font-semibold">10. Interactive Menu</h2>
+
+            <div class="group relative w-40">
+                <button class="w-full rounded bg-gray-800 px-4 py-2 text-white">
+                    Menu
+                </button>
+
+                <div class="absolute left-0 top-full hidden w-full rounded bg-white shadow-lg group-hover:block">
+                    <a href="#" class="block p-3 hover:bg-gray-200">Home</a>
+                    <a href="#" class="block p-3 hover:bg-gray-200">About</a>
+                    <a href="#" class="block p-3 hover:bg-gray-200">Contact</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+</body>
+</html>
